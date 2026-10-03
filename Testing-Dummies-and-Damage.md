@@ -1,0 +1,11 @@
+**English** | [简体中文](测试假人与伤害显示)
+
+# Testing dummies and damage display
+
+- `/kt dummy spawn` places a dummy at the block you are looking at, or in front of you, and loads your saved preset.
+- **Sneak + right-click with an empty main hand** opens the dummy editor. Configure equipment, attributes, creature type, and whether hits reduce health; Curios adds accessory editing when installed.
+- Combat displays include floating damage numbers, damage source/type, total damage, hit count, DPS, average DPS, and a death summary. Dummy panel text size (0.1–3.0×, default 1.0×) affects only the dummy overhead panel. Floating damage numbers on other mobs retain their separate Particle Scale setting.
+- Dummies enter standby when no players are nearby; server options control detection range, data broadcast range, update intervals, and disallowed equipment.
+- `/kt dummy help` shows the commands. `/kt dummy clear` removes **all loaded testing dummies in the command's current dimension**.
+
+The dummy command branches do not add an operator-level requirement. Treat their availability separately from the administrator-only rule editors.
