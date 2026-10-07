@@ -4,7 +4,7 @@
 
 Entity Control gives modpack authors and server administrators visual tools for mob spawning, encounter difficulty, block-break encounters, and combat testing. Its five modules share the KineticCore configuration interface.
 
-This local Wiki draft is pending publication. Choose a topic below; each topic has a separate Chinese page linked at the top.
+Choose a topic below; each topic has a separate Chinese page linked at the top.
 
 - [Installation and access](Installation)
 - [Spawn rules and biome spawn tables](Spawn-Rules-and-Biome-Tables)

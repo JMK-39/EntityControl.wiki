@@ -4,7 +4,7 @@
 
 Entity Control gives modpack authors and server administrators visual tools for mob spawning, encounter difficulty, block-break encounters, and combat testing. Its five modules share the KineticCore configuration interface.
 
-This local Wiki draft is pending publication. English and Chinese topics are separate pages, following KineticCore's Wiki layout.
+English and Chinese topics are separate pages, following KineticCore's Wiki layout.
 
 ### Tutorial topics
 
@@ -28,7 +28,7 @@ This local Wiki draft is pending publication. English and Chinese topics are sep
 
 Entity Control 为整合包作者和服务器管理员提供生物生成、遭遇战难度、破坏方块事件与战斗测试工具。五个模块统一使用 KineticCore 的配置界面。
 
-这是待上线的本地 Wiki 草稿。按照 KineticCore Wiki 的格式，中英文主题分别保存在独立页面中。
+按照 KineticCore Wiki 的格式，中英文主题分别保存在独立页面中。
 
 ### 教程主题
 
