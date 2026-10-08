@@ -4,6 +4,9 @@
 
 - `/kt dummy spawn` places a dummy at the block you are looking at, or in front of you, and loads your saved preset.
 - **Sneak + right-click with an empty main hand** opens the dummy editor. Configure equipment, attributes, creature type, and whether hits reduce health; Curios adds accessory editing when installed.
+- The equipment and player inventory keep their built-in slot textures. The separate accessory grid uses checkerboard slots with full-size icons and two-pixel gaps; scroll to reach additional slots.
+- Dummies have 16 accessory slots by default: one base slot plus 15 extra slots. Adjust **Extra Curio Slots** to change the extra count.
+- Existing configurations retain their saved extra-slot value; use 15 for a total of 16 slots.
 - Combat displays include floating damage numbers, damage source/type, total damage, hit count, DPS, average DPS, and a death summary. Dummy panel text size (0.1–3.0×, default 1.0×) affects only the dummy overhead panel. Floating damage numbers on other mobs retain their separate Particle Scale setting.
 - Dummies enter standby when no players are nearby; server options control detection range, data broadcast range, update intervals, and disallowed equipment.
 - `/kt dummy help` shows the commands. `/kt dummy clear` removes **all loaded testing dummies in the command's current dimension**.
