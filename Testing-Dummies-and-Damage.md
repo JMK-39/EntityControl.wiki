@@ -2,6 +2,9 @@
 
 # Testing dummies and damage display
 
+- Craft **Testing Dummy** in a crafting table using a vertical column: **hay block / armor stand / hay block**. Hold it and right-click a block to place it in a clear space.
+- **Sneak + left-click with an empty main hand** recovers the dummy directly into that hand. Equipment, Curios accessories, attributes, creature category, damage settings, and custom name are retained. This action does not deal damage. A recovered dummy item is consumed when placed, including in creative mode, to prevent duplicating stored equipment.
+- Jade shows both the right-click editor action and the left-click recovery action when installed.
 - `/kt dummy spawn` places a dummy at the block you are looking at, or in front of you, and loads your saved preset.
 - **Sneak + right-click with an empty main hand** opens the dummy editor. Configure equipment, attributes, creature type, and whether hits reduce health; Curios adds accessory editing when installed.
 - The equipment and player inventory keep their built-in slot textures. The separate accessory grid uses checkerboard slots with full-size icons and two-pixel gaps; scroll to reach additional slots.
@@ -14,3 +17,5 @@
 The dummy command branches do not add an operator-level requirement. Treat their availability separately from the administrator-only rule editors.
 
 - Open **Dummy Display (Client)** to adjust **Damage Number Distance** in game. Default: **64 blocks**; range: **1–1024 blocks**. Save to apply immediately to both floating and cumulative damage numbers. The setting does not change the dummy overhead panel, server broadcast range or entity tracking distance: the target must already be loaded on your client.
+
+- Configuration-menu values include hover explanations. Hover a label or control to read what it changes.
