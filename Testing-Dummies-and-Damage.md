@@ -12,3 +12,5 @@
 - `/kt dummy help` shows the commands. `/kt dummy clear` removes **all loaded testing dummies in the command's current dimension**.
 
 The dummy command branches do not add an operator-level requirement. Treat their availability separately from the administrator-only rule editors.
+
+- Open **Dummy Display (Client)** to adjust **Damage Number Distance** in game. Default: **64 blocks**; range: **1–1024 blocks**. Save to apply immediately to both floating and cumulative damage numbers. The setting does not change the dummy overhead panel, server broadcast range or entity tracking distance: the target must already be loaded on your client.
