@@ -19,3 +19,5 @@ The dummy command branches do not add an operator-level requirement. Treat their
 - Open **Dummy Display (Client)** to adjust **Damage Number Distance** in game. Default: **64 blocks**; range: **1–1024 blocks**. Save to apply immediately to both floating and cumulative damage numbers. The setting does not change the dummy overhead panel, server broadcast range or entity tracking distance: the target must already be loaded on your client.
 
 - Configuration-menu values include hover explanations. Hover a label or control to read what it changes.
+
+The dummy accessory editor's Back button is at the upper left, matching the return position used by the other Entity Control editors.

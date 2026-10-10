@@ -9,3 +9,5 @@ Configure a global default or an entity-specific rule; entity rules take priorit
 - Count successful waves and make the spawner enter a cooldown or break at the threshold.
 - Enable nearby-player notifications and inspect cooldown/progress through Jade when installed.
 - Save and apply changes immediately; use Restore to recover the stored pre-edit settings for an entity.
+
+Successful wave counts, cooldowns and original spawner settings are retained when the world is saved and reopened on all supported versions.
