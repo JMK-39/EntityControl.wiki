@@ -8,11 +8,10 @@ This module spawns configured entities when a player breaks an explicitly listed
 
 Select Max Health in the zombie's Random Attributes editor. Enter a minimum of 28 and a maximum of 60, then check the updated values on the rule row.
 
-![Selecting a zombie's Max Health and changing its draft range to 28–60 with the on-screen editor](https://raw.githubusercontent.com/wiki/JMK-39/EntityControl/media/tutorials-20261126/en.gif)
+![Selecting a zombie's Max Health and changing its draft range to 28–60 with the on-screen editor](https://raw.githubusercontent.com/wiki/JMK-39/EntityControl/media/bilingual-editors/EntityControl/en.gif)
 
-#### Narrated walkthrough
+[Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/EntityControl/media/bilingual-editors/EntityControl/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/EntityControl/media/bilingual-editors/EntityControl/en.srt)
 
-https://github.com/user-attachments/assets/00122cb9-11ec-4ac3-a95b-23ad3056867e
 
 1. Open Break-Triggered Spawns and add an exact trigger block.
 2. Set its base chance, optional increase after each failure, chance cap, and reset behavior.

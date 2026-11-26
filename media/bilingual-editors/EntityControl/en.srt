@@ -1,0 +1,15 @@
+1
+00:00:00,324 --> 00:00:03,944
+Open the zombie’s random attributes and select Max Health.
+
+2
+00:00:06,442 --> 00:00:08,192
+Set the minimum to twenty-eight.
+
+3
+00:00:10,466 --> 00:00:12,736
+Set the maximum to sixty.
+
+4
+00:00:14,814 --> 00:00:18,014
+Back in the list, the row shows the new health range.
